@@ -30,4 +30,4 @@ Boat game Sound.lua
 Weather.lua
 showroom.lua
 Locations.lua
-Boatgame.lua
+boatgame.lua
